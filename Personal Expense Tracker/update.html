@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Update Expense</title>
+<link rel="stylesheet" href="styl.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="name"><header><h1>Personal Expense Tracker</h1></header></div>
+<br><br>
+<center>
+<div class="a">
+<h2><b>Update Expense</b></h2><br><br>
+<p>Amount <input type="text" id="editAmount" placeholder="Enter Amount"></p><br>
+<p>Category <select id="editCategory">
+<option>Food</option>
+<option>Transport</option>
+<option>Utilities</option>
+<option>Entertainment</option>
+<option>Other</option>
+</select></p><br>
+<p>Date <input type="date" id="editDate"></p><br>
+<p><textarea id="editDesc" placeholder="Description"></textarea></p><br>
+<button onclick="saveUpdatedExpense()">Update Expense</button>
+</div>
+</center>
+</body>
+</html>
