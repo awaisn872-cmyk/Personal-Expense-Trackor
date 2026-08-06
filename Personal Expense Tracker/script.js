@@ -21,7 +21,7 @@ function loginUser() {
     if (savedPass && pass === savedPass) {
         localStorage.setItem("currentUser", user);
         alert("Login Successful!");
-        window.location.href = "dashboard.html";
+        window.location.href = "index~.html";
     } else {
         alert("Invalid Credentials!");
     }
